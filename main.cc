@@ -17,7 +17,8 @@ int main() {
         });
 
     std::vector<std::pair<std::string, std::string>> ssl_config = {
-        {"VerifyMode", "Require"}
+        {"VerifyMode", "Require"},
+        {"ClientCAFile", "/tmp/mtls_certs/ca.pem"}
     };
 
     app().setSSLFiles("/tmp/mtls_certs/server-cert.pem", "/tmp/mtls_certs/server-key.pem");
